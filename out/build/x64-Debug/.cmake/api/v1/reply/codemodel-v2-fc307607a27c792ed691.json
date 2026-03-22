@@ -1,0 +1,229 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "dependencies/glfw-3.4",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-dependencies.glfw-3.4-Debug-f228b286dde613ae93f5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.4"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "dependencies/glfw-3.4",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "dependencies/glfw-3.4/src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-dependencies.glfw-3.4.src-Debug-75f8b40119a3585e91be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.4"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "dependencies/glfw-3.4/src",
+					"targetIndexes" : 
+					[
+						0,
+						3
+					]
+				},
+				{
+					"build" : "dependencies/glfw-3.4/docs",
+					"jsonFile" : "directory-dependencies.glfw-3.4.docs-Debug-e135f519fd68f56a34da.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.4"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "dependencies/glfw-3.4/docs"
+				},
+				{
+					"build" : "src",
+					"childIndexes" : 
+					[
+						5,
+						6
+					],
+					"jsonFile" : "directory-src-Debug-c94b7c2814d5a21df52c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src"
+				},
+				{
+					"build" : "src/log-util",
+					"jsonFile" : "directory-src.log-util-Debug-524705fc7eb0e5d3fb6d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 0,
+					"source" : "src/log-util"
+				},
+				{
+					"build" : "src/types",
+					"childIndexes" : 
+					[
+						7
+					],
+					"jsonFile" : "directory-src.types-Debug-19d9cf0c3496f28d9918.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 0,
+					"source" : "src/types"
+				},
+				{
+					"build" : "src/types/generic",
+					"childIndexes" : 
+					[
+						8
+					],
+					"jsonFile" : "directory-src.types.generic-Debug-9a35e0396e2bfdfd0ba2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 0,
+					"source" : "src/types/generic"
+				},
+				{
+					"build" : "src/types/generic/template",
+					"jsonFile" : "directory-src.types.generic.template-Debug-3dd26f8f8a7b10d64686.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.18"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "src/types/generic/template"
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						4,
+						5,
+						6,
+						7,
+						8
+					],
+					"name" : "libsawwas",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"name" : "GLFW",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 2,
+					"id" : "glfw::@6829ae1741f58eae903f",
+					"jsonFile" : "target-glfw-Debug-ba08967214fe29c8d5cc.json",
+					"name" : "glfw",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libsawwas::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libsawwas-Debug-6b8e3442a231afbd4b34.json",
+					"name" : "libsawwas",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uninstall::@64277f11746b4d7c020e",
+					"jsonFile" : "target-uninstall-Debug-f9884bd7a074447220bc.json",
+					"name" : "uninstall",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "update_mappings::@6829ae1741f58eae903f",
+					"jsonFile" : "target-update_mappings-Debug-98a3f20d9f667f2bd397.json",
+					"name" : "update_mappings",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Program Files/VISUALSTUDIO2022PROJECTS/CMakeProject1/out/build/x64-Debug",
+		"source" : "C:/Program Files/VISUALSTUDIO2022PROJECTS/CMakeProject1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
